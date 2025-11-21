@@ -31,7 +31,9 @@ An interactive worship chord progression tool featuring piano keyboard visualiza
 
 ## 🚀 Live Demo
 
-Open `index_v9.html` in any modern web browser to use the application.
+**[Open Live Application](https://johnhinsoniii.github.io/chord-www/)** ← Click to use the app now!
+
+Or download and open `index.html` in any modern web browser.
 
 ## 📱 Responsive Design
 
